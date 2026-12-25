@@ -1,0 +1,26 @@
+{
+  "name": "MimiBloom — Розовый дневничок",
+  "short_name": "MimiBloom",
+  "description": "Нежный розовый дневничок цикла с зайкой и котиком 🎀🐰🌹",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF5F8",
+  "theme_color": "#FFE4EE",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

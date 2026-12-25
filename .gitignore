@@ -1,0 +1,12 @@
+# MimiBloom
+.gradle/
+backend/build/
+backend/data/
+backend/.gradle/
+backend/src/main/resources/static/
+frontend/node_modules/
+frontend/dist/
+.idea/
+*.iml
+.DS_Store
+.env

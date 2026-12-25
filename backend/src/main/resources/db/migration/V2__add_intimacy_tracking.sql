@@ -1,0 +1,2 @@
+ALTER TABLE daily_logs
+    ADD COLUMN sex_activity VARCHAR(24) NOT NULL DEFAULT 'NONE';

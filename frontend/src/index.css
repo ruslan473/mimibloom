@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+:root {
+  --bg-top: #fff5f8;
+  --bg-bottom: #ffdce9;
+  --card-bg: rgba(255, 255, 255, 0.88);
+  --card-border: #ffc4db;
+  --pink-soft: #ffe4ef;
+  --pink-main: #ff7eb3;
+  --pink-rose: #e84a83;
+  --pink-deep: #c9326b;
+  --ink-cocoa: #5a3444;
+  --ink-soft: #8f6376;
+  --gold-cream: #fff0b3;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100dvh;
+  color: var(--ink-cocoa);
+  font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'SF Pro Rounded', sans-serif;
+  background: var(--bg-top);
+  overscroll-behavior-y: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-cute {
+  font-family: 'Comfortaa', 'Nunito', -apple-system, sans-serif;
+}
+
+/* 4 Unlockable Ultra-Pink Kawaii Themes */
+.theme-strawberry-milk {
+  background-color: #fff5f8;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(255, 182, 213, 0.45) 0%, transparent 45%),
+    radial-gradient(circle at 86% 24%, rgba(255, 214, 231, 0.55) 0%, transparent 42%),
+    radial-gradient(rgba(255, 148, 194, 0.16) 1.5px, transparent 1.5px),
+    linear-gradient(180deg, #fff5f8 0%, #ffe4ef 55%, #ffd5e6 100%);
+  background-size: 100% 100%, 100% 100%, 24px 24px, 100% 100%;
+}
+
+.theme-rose-garden {
+  background-color: #fff0f5;
+  background-image:
+    radial-gradient(circle at 80% 10%, rgba(232, 74, 131, 0.2) 0%, transparent 45%),
+    radial-gradient(circle at 15% 75%, rgba(255, 158, 191, 0.35) 0%, transparent 50%),
+    linear-gradient(180deg, #fff1f6 0%, #ffd9e8 50%, #ffc4dc 100%);
+}
+
+.theme-gingham-ribbon {
+  background-color: #fff6fa;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 179, 211, 0.22) 0px,
+      rgba(255, 179, 211, 0.22) 22px,
+      transparent 22px,
+      transparent 44px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 179, 211, 0.22) 0px,
+      rgba(255, 179, 211, 0.22) 22px,
+      transparent 22px,
+      transparent 44px
+    ),
+    linear-gradient(180deg, #fff8fb 0%, #ffe9f2 100%);
+}
+
+.theme-sakura-dream {
+  background-color: #fff5fc;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(244, 187, 255, 0.34) 0%, transparent 48%),
+    radial-gradient(circle at 82% 70%, rgba(255, 173, 210, 0.38) 0%, transparent 48%),
+    linear-gradient(180deg, #fff5fc 0%, #fce1f5 52%, #ffd8ea 100%);
+}
+
+/* Plush Coquette Glass & Lace Cards */
+.pink-card {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 2px solid rgba(255, 196, 219, 0.9);
+  border-radius: 28px;
+  box-shadow:
+    0 12px 30px -10px rgba(232, 74, 131, 0.18),
+    inset 0 2px 0 rgba(255, 255, 255, 0.95);
+}
+
+.lace-card {
+  position: relative;
+  background: rgba(255, 252, 254, 0.92);
+  border: 2px dashed #ffb5d2;
+  border-radius: 28px;
+  box-shadow:
+    0 10px 26px -8px rgba(255, 126, 179, 0.24),
+    0 0 0 4px rgba(255, 255, 255, 0.8),
+    inset 0 2px 10px rgba(255, 214, 231, 0.35);
+}
+
+.pill-pink {
+  background: linear-gradient(180deg, #ff99c3 0%, #ff6fa8 55%, #ec4b87 100%);
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.72);
+  box-shadow:
+    0 10px 22px -6px rgba(232, 74, 131, 0.5),
+    inset 0 3px 6px rgba(255, 255, 255, 0.55);
+  transition: transform 0.14s ease, filter 0.14s ease;
+}
+
+.pill-pink:active {
+  transform: scale(0.96);
+  filter: brightness(0.97);
+}
+
+.pill-soft {
+  background: linear-gradient(180deg, #ffffff 0%, #ffe8f2 100%);
+  color: var(--ink-cocoa);
+  border: 2px solid #ffc6dc;
+  box-shadow:
+    0 6px 14px -6px rgba(232, 74, 131, 0.2),
+    inset 0 2px 0 rgba(255, 255, 255, 0.9);
+  transition: transform 0.14s ease;
+}
+
+.pill-soft:active {
+  transform: scale(0.96);
+}
+
+/* Ambient floating petals */
+@keyframes floatPetal {
+  0% {
+    transform: translateY(100vh) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.55;
+  }
+  85% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translateY(-12vh) translateX(26px) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+.ambient-petal {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  animation: floatPetal linear infinite;
+}
+
+@keyframes softPulseRing {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(255, 126, 179, 0.32), 0 14px 36px -8px rgba(232, 74, 131, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(255, 126, 179, 0.04), 0 18px 42px -6px rgba(232, 74, 131, 0.42);
+  }
+}
+
+.bloom-ring-glow {
+  animation: softPulseRing 3.4s ease-in-out infinite;
+}
+
+/* Custom pink scrollbars hidden on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
